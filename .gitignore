@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# ML models (avoid large files)
+*.h5
+*.pkl
+
+# Datasets (usually large)
+data/
+datasets/
+
+# Virtual environment
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
